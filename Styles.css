@@ -1,0 +1,163 @@
+ */
+@import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;700&family=Playfair+Display:wght@700&display=swap");
+
+
+body {
+  font-family: "Nunito Sans", sans-serif;
+  line-height: 1.7;
+  margin: 0;
+  padding: 0;
+  background-color: #eeeeee;
+  background-image: url("https://www.transparenttextures.com/patterns/concrete-wall-2.png"); /* Textura suave e elegante */
+  color: #4c1f7a; 
+  transition: background-color 0.5s ease;
+}
+
+
+header {
+  background-color: #4c1f7a; 
+  color: #ff8000; 
+  padding: 2.5rem 2rem;
+  text-align: center;
+  border-bottom: 5px solid #219b9d; /
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+  margin: 0;
+  font-family: "Playfair Display", serif;
+  font-size: 3.5rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+nav {
+  margin-top: 1.5rem;
+}
+
+nav a {
+  color: #ff8000;
+  text-decoration: none;
+  margin: 0 25px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  position: relative;
+  transition: color 0.4s ease, transform 0.3s ease;
+}
+
+
+nav a:hover {
+  color: #219b9d; 
+  transform: translateY(-3px);
+}
+
+
+nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 100%;
+  height: 2px;
+  background-color: #219b9d;
+  transform: scaleX(0);
+  transition: transform 0.3s ease-out;
+}
+
+nav a:hover::after {
+  transform: scaleX(1);
+}
+
+
+main {
+  max-width: 900px;
+  margin: 2.5rem auto;
+  padding: 0 1.5rem;
+}
+
+
+article {
+  background-color: #ffffff; 
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 2rem 2.5rem;
+  margin-bottom: 2.5rem;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+article:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.2);
+}
+
+article h2 {
+  color: #219b9d; 
+  font-size: 2rem;
+  font-family: "Playfair Display", serif;
+  border-bottom: 3px solid #ff8000;
+  padding-bottom: 0.8rem;
+  margin-top: 0;
+  letter-spacing: 1px;
+}
+
+article p {
+  font-size: 1.1rem;
+  color: #333;
+}
+
+article img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+article a {
+  color: #ff8000; 
+  font-weight: bold;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+article a:hover {
+  color: #4c1f7a; 
+  text-decoration: underline;
+}
+
+footer {
+  background-color: #4c1f7a; 
+  color: #ffffff;
+  text-align: center;
+  padding: 2rem;
+  margin-top: 3rem;
+  font-size: 1rem;
+  border-top: 3px solid #219b9d;
+}
+
+footer a {
+  color: #ff8000;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #219b9d; 
+}
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
